@@ -1,4 +1,4 @@
-package com.javaBasics;
+package com.operators;
 
 public class Example2 {
     public static void main(String[] args) {

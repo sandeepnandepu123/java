@@ -1,4 +1,4 @@
-package com.javaBasics;
+package com.operators;
 
 import java.util.Scanner;
 

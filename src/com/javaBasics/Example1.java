@@ -1,6 +1,4 @@
-package com.javaBasics;
-
-import java.util.Scanner;
+package com.operators;
 
 public class Example1 {
     public static void main(String[] args) {
